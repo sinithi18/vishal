@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vishal, will you be my Valentine? 💕</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #ffd1e3, #ff4b6e 45%, #3b0b24 100%);
+      color: #fff;
+      padding: 20px;
+    }
+
+    .wrapper {
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 22px;
+      padding: 22px 18px 20px;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+      opacity: 0.95;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .photos {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .photos img {
+      width: 110px;
+      height: 110px;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 2px solid #fff;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    button {
+      border: none;
+      border-radius: 999px;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    #yesBtn {
+      background: linear-gradient(135deg, #ff6b88, #ffb6d9);
+      color: #3b0b24;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    #yesOfcBtn {
+      background: #ffe3f0;
+      color: #b3003b;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    button:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    button:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .message {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-top: 6px;
+    }
+
+    .hearts {
+      margin-top: 14px;
+      font-size: 1.5rem;
+    }
+
+    small {
+      display: block;
+      margin-top: 16px;
+      font-size: 0.75rem;
+      opacity: 0.85;
+    }
+
+    .floating-hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 18px;
+      animation: floatUp 9s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) translateX(0) scale(0.7);
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-15vh) translateX(30px) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 18px 14px 16px;
+      }
+      .photos img {
+        width: 95px;
+        height: 95px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true">
+    <span class="heart" style="left: 5%; animation-delay: 0s;">❤️</span>
+    <span class="heart" style="left: 22%; animation-delay: 2s;">💖</span>
+    <span class="heart" style="left: 40%; animation-delay: 4s;">💕</span>
+    <span class="heart" style="left: 58%; animation-delay: 1s;">💘</span>
+    <span class="heart" style="left: 76%; animation-delay: 3s;">💝</span>
+    <span class="heart" style="left: 90%; animation-delay: 5s;">💞</span>
+  </div>
+
+  <div class="wrapper">
+    <!-- First card: the question -->
+    <div class="card" id="questionCard">
+      <h1>Vishal, will you be my Valentine? 💌</h1>
+      <h2>From Srinithi, who is already obsessed with you 💖</h2>
+
+      <div class="photos">
+        <!-- Replace these src with your real couple photos -->
+        <img src="sri2.jpg" alt="Vishal and Srinithi 1" />
+        <img src="vish.jpg" alt="Vishal and Srinithi 2" />
+      </div>
+
+      <p>
+        You are the best boyfriend ever, my favourite person, my safe place, and the reason I smile at my phone like an idiot.  
+        Soooo… will you officially be my Valentine this year?
+      </p>
+
+      <div class="buttons">
+        <button id="yesBtn">Yes</button>
+        <button id="yesOfcBtn">Yes, ofc 😏</button>
+      </div>
+    </div>
+
+    <!-- Second card: after he clicks yes -->
+    <div class="card hidden" id="answerCard">
+      <h1>YAY, YOU SAID YES! 🥰</h1>
+      <p class="message">
+        Okay, now it’s official: you are my Valentine and my best decision ever.  
+        Thank you for being the sweetest, funniest, most patient boyfriend in the world.  
+        You make everything better just by being you, and I’m so, so lucky to have you. 💘
+      </p>
+      <div class="hearts">❤️ 💖 💘 💝 💕 💞</div>
+      <small>Screenshots are required as proof that you agreed and can’t escape now 😌</small>
+    </div>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const yesOfcBtn = document.getElementById("yesOfcBtn");
+    const questionCard = document.getElementById("questionCard");
+    const answerCard = document.getElementById("answerCard");
+
+    function showAnswer() {
+      questionCard.classList.add("hidden");
+      answerCard.classList.remove("hidden");
+    }
+
+    yesBtn.addEventListener("click", showAnswer);
+    yesOfcBtn.addEventListener("click", showAnswer);
+
+
+  </script>
+
+<button onclick="window.location.href='ten.html'" class="love-btn">
+    Do you want to see the reasons why I fell for you? 💕
+</button>
+<style>
+.love-btn {
+    display: block;
+    margin: 25px auto 0;
+    background: linear-gradient(135deg, #ff4b9a, #e13987);
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(255,75,154,0.5);
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+.love-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(255,75,154,0.7);
+}
+.love-btn:active {
+    transform: translateY(-1px);
+}
+
+</style>
+
+</body>
+</html>

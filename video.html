@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Video</title>
+    <style>
+        body { 
+            font-family: "Poppins", Arial, sans-serif; 
+            background: linear-gradient(135deg, #ffe0f0, #ffc2d8); 
+            color: #4a2040; 
+            margin: 0; 
+            min-height: 100vh; 
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container { 
+            max-width: 700px; 
+            width: 90%; 
+            text-align: center; 
+        }
+        .card { 
+            background: #fff; 
+            padding: 40px 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15); 
+        }
+        h1 { 
+            color: #d12b7b; 
+            font-size: 2.2rem; 
+            margin-top: 0; 
+        }
+        video { 
+            width: 100%; 
+            max-width: 550px; 
+            height: auto; 
+            border-radius: 15px; 
+            margin: 20px 0;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .btn { 
+            display: inline-block; 
+            margin: 15px 10px; 
+            background: linear-gradient(135deg, #ff4b9a, #e13987); 
+            color: #fff; 
+            text-decoration: none; 
+            padding: 15px 30px; 
+            font-size: 1rem; 
+            border-radius: 50px; 
+            box-shadow: 0 8px 20px rgba(255,75,154,0.45); 
+            transition: all 0.3s ease; 
+        }
+        .btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 12px 25px rgba(255,75,154,0.6); 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Our 43-Second Love 💕</h1>
+            <p style="font-size: 1.2rem; color: #7a406c;">Just for you, my love...</p>
+            
+            <!-- YOUR VIDEO - EXACTLY "love.mp4" -->
+            <video controls preload="auto" poster="">
+                <source src="love.mp4" type="video/mp4">
+                Your browser doesn't support video. 
+            </video>
+            
+            <div style="margin-top: 30px;">
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
